@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f3eb">
+  <title>Dois anos de nós</title>
+  <meta name="description" content="Uma lembrança dos nossos dois anos de namoro.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="Nossa história, início">
+        <span class="brand-mark" aria-hidden="true">♡</span>
+        <span>Nossa história</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#tempo">Nosso tempo</a>
+        <a href="#memorias">Memórias</a>
+        <a href="#carta">Para você</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="line"></span> 21 DE DEZEMBRO DE 2024</div>
+          <h1>Dois anos<br><em>de nós.</em></h1>
+          <p>Uma coleção de momentos, sorrisos e lembranças de tudo que vivemos juntos.</p>
+          <a class="primary-button" href="#memorias">Explorar nossas memórias <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-art">
+          <div class="portrait-outline"></div>
+          <div class="portrait">
+            <img src="assets/momento-5.webp" alt="Nós dois juntos sob uma luz rosada" fetchpriority="high">
+          </div>
+          <span class="sparkle sparkle-one" aria-hidden="true">✳</span>
+          <span class="sparkle sparkle-two" aria-hidden="true">✧</span>
+          <div class="photo-note" aria-hidden="true"><span>✳</span> nós dois</div>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>UMA HISTÓRIA DE AMOR</span><span class="scroll-hint">↓</span><span>DESDE 2024</span></div>
+    </section>
+    <section class="time-section" id="tempo">
+      <div class="section-inner">
+        <div class="section-kicker light"><span class="line"></span> CADA INSTANTE</div>
+        <h2>O tempo de <em>nós</em></h2>
+        <p class="time-intro">Desde o dia em que começamos a namorar.</p>
+        <div class="counter" aria-label="Tempo de namoro">
+          <div><strong id="days">—</strong><span>dias</span></div>
+          <div><strong id="hours">—</strong><span>horas</span></div>
+          <div><strong id="minutes">—</strong><span>minutos</span></div>
+          <div><strong id="seconds">—</strong><span>segundos</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="memories section-inner" id="memorias">
+      <div class="section-kicker"><span class="line"></span> NOSSO ÁLBUM</div>
+      <h2>Memórias <em>nossas</em></h2>
+      <p class="section-description">Pequenos pedaços de uma história que eu amo viver com você.</p>
+      <div class="gallery">
+        <button class="gallery-item" data-index="0" aria-label="Ampliar foto 1"><img src="assets/momento-0.webp" alt="Nós dois em frente à roda-gigante" loading="lazy"></button>
+        <button class="gallery-item" data-index="1" aria-label="Ampliar foto 2"><img src="assets/momento-1.webp" alt="Uma selfie nossa juntos" loading="lazy"></button>
+        <button class="gallery-item" data-index="2" aria-label="Ampliar foto 3"><img src="assets/momento-2.webp" alt="Retrato em preto e branco" loading="lazy"></button>
+        <button class="gallery-item wide" data-index="3" aria-label="Ampliar foto 4"><img src="assets/momento-3.webp" alt="Corações e cadeados vermelhos" loading="lazy"></button>
+        <button class="gallery-item" data-index="4" aria-label="Ampliar foto 5"><img src="assets/momento-4.webp" alt="Retrato com uma blusa vermelha" loading="lazy"></button>
+        <button class="gallery-item" data-index="5" aria-label="Ampliar foto 6"><img src="assets/momento-5.webp" alt="Nós dois sob uma luz rosada" loading="lazy"></button>
+        <button class="gallery-item" data-index="6" aria-label="Ampliar foto 7"><img src="assets/momento-6.webp" alt="Nossa foto no espelho" loading="lazy"></button>
+        <button class="gallery-item" data-index="7" aria-label="Ampliar foto 8"><img src="assets/momento-7.webp" alt="Retrato no carro" loading="lazy"></button>
+      </div>
+    </section>
+    <section class="letter-section" id="carta">
+      <div class="letter">
+        <div class="letter-icon" aria-hidden="true">♡</div>
+        <div class="section-kicker">UMA CARTINHA</div>
+        <h2>Para <em>você.</em></h2>
+        <p>Obrigado por estar sempre aqui comigo. Eu te amo muito e quero viver muitos e muitos anos ao teu lado. Que a nossa história seja sempre cheia de amor e que sejamos muito felizes juntos.</p>
+        <span class="signature">Com amor, Pedro Afonso</span>
+      </div>
+    </section>
+  </main>
+  <footer><span>♡</span> Nossa história · Desde 21.12.2024</footer>
+  <dialog id="lightbox" aria-label="Visualização de fotos">
+    <button class="close" aria-label="Fechar">×</button>
+    <button class="prev" aria-label="Foto anterior">‹</button>
+    <img id="lightbox-image" alt="">
+    <button class="next" aria-label="Próxima foto">›</button>
+    <div id="photo-count" aria-live="polite"></div>
+  </dialog>
+</body>
+</html>
