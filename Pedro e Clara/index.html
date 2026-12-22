@@ -1,182 +1,94 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#ff7aa2" />
-    <title>Pedro & Clara — Para sempre</title>
-
-    <meta name="description" content="Um cantinho especial e romântico (textos serão colocados depois)." />
-    <meta property="og:title" content="Pedro & Clara — Para sempre" />
-    <meta property="og:description" content="Um cantinho especial e romântico (textos serão colocados depois)." />
-    <meta property="og:type" content="website" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
-
-    <link rel="stylesheet" href="assets/styles.css" />
-    <script defer src="assets/script.js"></script>
-  </head>
-  <body>
-    <div class="hearts-bg" aria-hidden="true"></div>
-
-    <header class="nav">
-      <div class="container">
-        <div class="brand">Pedro <span>&</span> Clara</div>
-        <nav>
-          <a href="#hero">Início</a>
-          <a href="#contador">Contador</a>
-          <a href="#galeria">Galeria</a>
-          <a href="#historia">História</a>
-          <a href="#mensagens">Mensagens</a>
-        </nav>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f3eb">
+  <title>Dois anos de nós</title>
+  <meta name="description" content="Uma lembrança dos nossos dois anos de namoro.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="Nossa história, início">
+        <span class="brand-mark" aria-hidden="true">♡</span>
+        <span>Nossa história</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#tempo">Nosso tempo</a>
+        <a href="#memorias">Memórias</a>
+        <a href="#carta">Para você</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="line"></span> 21 DE DEZEMBRO DE 2024</div>
+          <h1>Dois anos<br><em>de nós.</em></h1>
+          <p>Uma coleção de momentos, sorrisos e lembranças de tudo que vivemos juntos.</p>
+          <a class="primary-button" href="#memorias">Explorar nossas memórias <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-art">
+          <div class="portrait-outline"></div>
+          <div class="portrait">
+            <img src="assets/momento-5.webp" alt="Nós dois juntos sob uma luz rosada" fetchpriority="high">
+          </div>
+          <span class="sparkle sparkle-one" aria-hidden="true">✳</span>
+          <span class="sparkle sparkle-two" aria-hidden="true">✧</span>
+          <div class="photo-note" aria-hidden="true"><span>✳</span> nós dois</div>
+        </div>
       </div>
-    </header>
-
-    <main>
-      <section id="hero" class="hero section">
-        <div class="container hero-inner glass">
-          <div class="hero-text">
-            <h1>Pedro & Clara</h1>
-            <p class="subtitle">Eu amo você meu amor, você é a coisa mais especial que já aconteceu comigo ❤️</p>
-            <a class="btn primary" href="#contador">Ver nosso tempo juntos</a>
-          </div>
-          <div class="hero-photo">
-            <img src="fotos-amor/7269bf79-cc97-41e2-be66-50a35df39efe.jpg" alt="Foto especial" />
-          </div>
+      <div class="hero-bottom"><span>UMA HISTÓRIA DE AMOR</span><span class="scroll-hint">↓</span><span>DESDE 2024</span></div>
+    </section>
+    <section class="time-section" id="tempo">
+      <div class="section-inner">
+        <div class="section-kicker light"><span class="line"></span> CADA INSTANTE</div>
+        <h2>O tempo de <em>nós</em></h2>
+        <p class="time-intro">Desde o dia em que começamos a namorar.</p>
+        <div class="counter" aria-label="Tempo de namoro">
+          <div><strong id="days">—</strong><span>dias</span></div>
+          <div><strong id="hours">—</strong><span>horas</span></div>
+          <div><strong id="minutes">—</strong><span>minutos</span></div>
+          <div><strong id="seconds">—</strong><span>segundos</span></div>
         </div>
-      </section>
-
-      <section id="contador" class="section">
-        <div class="container">
-          <div class="section-head">
-            <h2>Estamos juntos há</h2>
-            <p>Desde 21/12/2024</p>
-          </div>
-
-          <div class="counter glass">
-            <div class="counter-top">
-              <div class="time-pill">
-                <span id="years">0</span>
-                <small>anos</small>
-              </div>
-              <div class="time-pill">
-                <span id="months">0</span>
-                <small>meses</small>
-              </div>
-              <div class="time-pill">
-                <span id="days">0</span>
-                <small>dias</small>
-              </div>
-            </div>
-
-            <div class="counter-bottom">
-              <div class="unit">
-                <span id="hours">00</span>
-                <small>horas</small>
-              </div>
-              <div class="sep">:</div>
-              <div class="unit">
-                <span id="minutes">00</span>
-                <small>min</small>
-              </div>
-              <div class="sep">:</div>
-              <div class="unit">
-                <span id="seconds">00</span>
-                <small>seg</small>
-              </div>
-            </div>
-          </div>
-
-          <p class="counter-note">E eu quero ficar junto de ti até o último dia de minha vida</p>
-        </div>
-      </section>
-
-      <section id="galeria" class="section">
-        <div class="container">
-          <div class="section-head">
-            <h2>Galeria</h2>
-            <p>Algumas fotos da gente que eu amo (principalmente suas)</p>
-          </div>
-
-          <div class="gallery">
-            <figure class="card">
-              <img src="fotos-amor/56f65e48-fa00-4de3-8e21-23e50578df4d.jpg" alt="Foto 1" />
-            </figure>
-            <figure class="card">
-              <img src="fotos-amor/627f1688-91e3-41c8-ab4f-9f38132da9f5.jpg" alt="Foto 2" />
-            </figure>
-            <figure class="card">
-              <img src="fotos-amor/7269bf79-cc97-41e2-be66-50a35df39efe.jpg" alt="Foto 3" />
-            </figure>
-            <figure class="card">
-              <img src="fotos-amor/737b894c-154e-4573-936b-01713b6d0145.jpg" alt="Foto 4" />
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <section id="historia" class="section">
-        <div class="container">
-          <div class="section-head">
-            <h2>Nossa história</h2>
-            <p>Nosso início, e nossas promessas até hoje ❤️</p>
-          </div>
-
-          <div class="timeline">
-            <div class="tl-item glass">
-              <div class="tl-dot"></div>
-              <div class="tl-content">
-                <h3>O Dia em que eu descobri que te amava</h3>
-                <p>Não demorou muito, foi apenas sair com você pela segunda vez e ver seus olhinhos brilharem ❤️</p>
-                <span class="date">08/12/2024</span>
-              </div>
-            </div>
-            <div class="tl-item glass">
-              <div class="tl-dot"></div>
-              <div class="tl-content">
-                <h3>O Pedido de Namoro</h3>
-                <p>O dia que oficializamos tudo, em que nós resolvemos juntar nossa vida e ficarmos juntos para sempre!</p>
-                <span class="date">21/12/2024</span>
-              </div>
-            </div>
-            <div class="tl-item glass">
-              <div class="tl-dot"></div>
-              <div class="tl-content">
-                <h3>A Primeira vez que Você disse que me Amava</h3>
-                <p>No cinema, eu quase não acreditei em meus ouvidos. Eu nunca fui tão feliz em minha vida inteira.</p>
-                <span class="date">06/01/2025</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="mensagens" class="section soft">
-        <div class="container">
-          <div class="section-head">
-            <h2>Mensagens</h2>
-            <p>Você é o amor da minha vida inteira, eu faria de tudo por ti. Muito obrigado por ser essa pessoa incrível que você é ❤️</p>
-          </div>
-
-          <div class="quotes">
-            <blockquote class="glass">UMA FRASE : “Cada dia ao teu lado é um novo presente em minha vida”</blockquote>
-            <blockquote class="glass">UMA PROMESSA : “Vamos nos casar, quero construir uma vida toda contigo”</blockquote>
-            <blockquote class="glass">UMA LEMBRANÇA : O dia que você pediu para eu te prometer que casaria contigo”</blockquote>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <div class="container">
-        <p>Feito com <span class="heart">❤</span> para nós dois</p>
       </div>
-    </footer>
-
-    <button class="to-top" aria-label="Voltar ao topo">↑</button>
-  </body>
+    </section>
+    <section class="memories section-inner" id="memorias">
+      <div class="section-kicker"><span class="line"></span> NOSSO ÁLBUM</div>
+      <h2>Memórias <em>nossas</em></h2>
+      <p class="section-description">Pequenos pedaços de uma história que eu amo viver com você.</p>
+      <div class="gallery">
+        <button class="gallery-item" data-index="0" aria-label="Ampliar foto 1"><img src="assets/momento-0.webp" alt="Nós dois em frente à roda-gigante" loading="lazy"></button>
+        <button class="gallery-item" data-index="1" aria-label="Ampliar foto 2"><img src="assets/momento-1.webp" alt="Uma selfie nossa juntos" loading="lazy"></button>
+        <button class="gallery-item" data-index="2" aria-label="Ampliar foto 3"><img src="assets/momento-2.webp" alt="Retrato em preto e branco" loading="lazy"></button>
+        <button class="gallery-item wide" data-index="3" aria-label="Ampliar foto 4"><img src="assets/momento-3.webp" alt="Corações e cadeados vermelhos" loading="lazy"></button>
+        <button class="gallery-item" data-index="4" aria-label="Ampliar foto 5"><img src="assets/momento-4.webp" alt="Retrato com uma blusa vermelha" loading="lazy"></button>
+        <button class="gallery-item" data-index="5" aria-label="Ampliar foto 6"><img src="assets/momento-5.webp" alt="Nós dois sob uma luz rosada" loading="lazy"></button>
+        <button class="gallery-item" data-index="6" aria-label="Ampliar foto 7"><img src="assets/momento-6.webp" alt="Nossa foto no espelho" loading="lazy"></button>
+        <button class="gallery-item" data-index="7" aria-label="Ampliar foto 8"><img src="assets/momento-7.webp" alt="Retrato no carro" loading="lazy"></button>
+      </div>
+    </section>
+    <section class="letter-section" id="carta">
+      <div class="letter">
+        <div class="letter-icon" aria-hidden="true">♡</div>
+        <div class="section-kicker">UMA CARTINHA</div>
+        <h2>Para <em>você.</em></h2>
+        <p>Obrigado por estar sempre aqui comigo. Eu te amo muito e quero viver muitos e muitos anos ao teu lado. Que a nossa história seja sempre cheia de amor e que sejamos muito felizes juntos.</p>
+        <span class="signature">Com amor, Pedro Afonso</span>
+      </div>
+    </section>
+  </main>
+  <footer><span>♡</span> Nossa história · Desde 21.12.2024</footer>
+  <dialog id="lightbox" aria-label="Visualização de fotos">
+    <button class="close" aria-label="Fechar">×</button>
+    <button class="prev" aria-label="Foto anterior">‹</button>
+    <img id="lightbox-image" alt="">
+    <button class="next" aria-label="Próxima foto">›</button>
+    <div id="photo-count" aria-live="polite"></div>
+  </dialog>
+</body>
 </html>
-
-
